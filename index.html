@@ -38,12 +38,12 @@
       <div class="link-box" id="outLink"></div>
       <div class="copy-wrap"><button class="btn-copy" id="copyBtn">复制中转链接</button></div>
     </div>
-    <p class="hint">也可以直接访问 /panquark/分享ID，例如 <span id="demo"></span></p>
+    <p class="hint">也可以直接访问 /quarkpan/分享ID，例如 <span id="demo"></span></p>
   </div>
 </div>
 <script>
 (function(){
-  document.getElementById('demo').textContent = location.origin + '/panquark/d7cd65fcf01b';
+  document.getElementById('demo').textContent = location.origin + '/quarkpan/d7cd65fcf01b';
   var input = document.getElementById('input');
   var result = document.getElementById('result');
   var outLink = document.getElementById('outLink');
@@ -52,7 +52,7 @@
     var v = input.value.trim();
     var m = v.match(/pan\.quark\.cn\/s\/([A-Za-z0-9]+)/) || v.match(/^([A-Za-z0-9]{8,})$/);
     if(!m){ outLink.textContent = '识别不到分享ID，请粘贴完整的夸克分享链接'; result.style.display='block'; return; }
-    var link = location.origin + '/panquark/' + m[1];
+    var link = location.origin + '/quarkpan/' + m[1];
     outLink.textContent = link;
     result.style.display='block';
     copyBtn.textContent = '复制中转链接';
