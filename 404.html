@@ -47,11 +47,11 @@
 </div>
 <div class="card" id="errCard" style="display:none">
   <div class="header"><div class="logo">Q</div><h1>夸克网盘分享</h1></div>
-  <p class="error">链接无效，请检查地址是否正确。<br>正确格式：/s/夸克分享ID</p>
+  <p class="error">链接无效，请检查地址是否正确。<br>正确格式：/panquark/夸克分享ID</p>
 </div>
 <script>
 (function(){
-  var m = location.pathname.match(/\/s\/([A-Za-z0-9]+)/);
+  var m = location.pathname.match(/\/panquark\/([A-Za-z0-9]+)/);
   var q = new URLSearchParams(location.search).get('id');
   var id = m ? m[1] : (q || '');
   if(!id){ document.getElementById('errCard').style.display='block'; return; }
